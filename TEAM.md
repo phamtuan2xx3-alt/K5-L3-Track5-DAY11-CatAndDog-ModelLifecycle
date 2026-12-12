@@ -38,8 +38,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @BSFactor
 
-- Việc đã làm: Chưa ghi; tự cập nhật sau khi thực hiện phần được giao.
-- Điều học được: Tự ghi sau lab.
+- Việc đã làm: Hoàn thiện `ngay-11/tai-hien.csv` (V1–V8, đạt `kiem_tai_hien.py`); đăng ký DriverFast 2.0 vào `ket-qua/so-mo-hinh.json` (mã băm `2d8267ed`), thử chuyển giai đoạn bị cổng từ chối (`NHOM_PT` tự duyệt nhảy cóc sang `VAN_HANH`) rồi đưa qua đúng cổng (`CHU_HT` duyệt `KIEM_DINH`, `UB_AI` duyệt `VAN_HANH`) và điền mục 1 trong `ngay-11/bao-cao-vong-doi.md`; chạy `scripts/ap_nguong.py` sinh `ket-qua/canh-bao.md` theo ngưỡng Tiệp chốt; chạy `scripts/kiem_dinh.py tat-ca` sau commit đăng ký trước mục 0 của Tuấn để sinh 4 file `ket-qua/phan-b-*.md`; viết mục 1–2 trong `ngay-11/lab-11-phan-b/tra-loi.md`; hoàn thiện `ngay-11/lab-11.md` và soát số liệu trong phần báo cáo của Tuấn. Còn chờ ghép mục 2–3 báo cáo và mục 3–4 Phần B trước vòng kiểm tra cuối.
+- Điều học được: Sổ đăng ký mô hình lưu mã băm trọng số, ngưỡng duyệt và lịch sử từ chối cổng là điều kiện bắt buộc để phân biệt thay đổi cấu hình không được duyệt (như ngưỡng 0.58 ở T6) với trôi dữ liệu. Ở Phần B, phân vị 99 của PSI lớn nhất dưới H0 chỉ là 0.019 ở n = 800, cho thấy quy tắc kinh nghiệm 0.10/0.25 không gắn với α và p-value nhỏ không đồng nghĩa mức độ tác động như nhau; đồng thời kiểm định đồng thời 24 ô phải hiệu chỉnh đa kiểm định (Bonferroni/BH) để loại báo động sai như `T5 · Loại xe`.
 
 ### @nguyenquangtiep
 

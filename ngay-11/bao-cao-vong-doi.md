@@ -4,9 +4,9 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: DriverFast 2.0 đang ở giai đoạn VAN_HANH (ngưỡng duyệt 0.50); 8 ký tự đầu mã băm mô hình là `2d8267ed` (mã băm dữ liệu `804d5797`, mã nguồn `ce696694`, cấu hình `77ef76ff`, khớp `ket-qua/so-mo-hinh.json`).
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: Bước 2 (`PHAT_TRIEN->VAN_HANH`) do `NHOM_PT` gửi chỉ kèm `EV-KD` đã bị cổng từ chối và ghi vào lịch sử vì 4 lỗi: nhảy cóc từ `PHAT_TRIEN` sang `VAN_HANH` bỏ qua `KIEM_DINH`; vi phạm phân tách nhiệm vụ do người phát triển tự duyệt mô hình của mình; thiếu bằng chứng `EV-CN`, `EV-GS`; thiếu `--ghi-chu` nêu căn cứ quyết định.
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: Bước 3 `CHU_HT` duyệt chuyển `PHAT_TRIEN->KIEM_DINH` dựa trên `EV-DS`, `EV-CB`, `EV-MC`; bước 4 `UB_AI` (Ủy ban Quản trị AI) duyệt chuyển `KIEM_DINH->VAN_HANH` cho hệ thống cấp 3 dựa trên `EV-KD` (báo cáo kiểm định độc lập), `EV-GS` (kế hoạch giám sát có ngưỡng và hành động) và `EV-CN` (thiết kế giám sát của con người).
 
 ## 2. Sáu tháng giám sát
 
