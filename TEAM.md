@@ -43,5 +43,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenquangtiep
 
-- Việc đã làm: Chưa ghi; tự cập nhật sau khi thực hiện phần được giao.
-- Điều học được: Tự ghi sau lab.
+- Việc đã làm: Xây dựng bốn ngưỡng giám sát, phân loại sáu tháng vận hành, điều tra thay đổi ngưỡng tại T6 và hoàn thiện tám kiểm soát vòng đời DriverFast. Đối chiếu số liệu trong bản kiểm thử cục bộ và bàn giao mục 2–3 báo cáo.
+- Điều học được: PSI ổn định không loại trừ thay đổi trái phép. T6 có 84/800 đề xuất khác với ngưỡng được duyệt; tỷ lệ ảnh hưởng của nữ cao hơn nam dù số tuyệt đối thấp hơn. Cần theo dõi cả đầu vào, đầu ra và vết kiểm toán, đồng thời quy định người có quyền dừng.

@@ -10,16 +10,16 @@
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4; PSI đầu vào 1.29 ≥ 0.25, tỷ lệ khớp 0.57 ≤ 0.60 và lệch tỷ lệ duyệt 0.32 ≥ 0.12. Mỗi tháng có 800 quyết định. CHU_HT tạm dừng đề xuất AI, chuyển xét thủ công và báo UB_AI.
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): TD-03 đổi bộ đề lái xe và luật sang đề B, Trưởng phòng Đào tạo duyệt nhưng không báo chủ hệ thống. PSI điểm thi 1.29, tỷ lệ duyệt 0.87 và tỷ lệ khớp 0.57. Thang điểm mới có thể làm thay đổi ý nghĩa điểm thi; chưa có nhãn kết quả thật để khẳng định trôi khái niệm. TD-04 ở T5 quy đổi điểm đề B về thang đề A; PSI điểm thi giảm về 0.00 khi làm tròn.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Nữ; tỷ lệ đề xuất duyệt 132/283 = 0.47 so với nam 291/517 = 0.56, DI 0.83. TD-05 tuyển ứng viên nữ mới vào nghề; tỷ lệ có không quá 2 năm kinh nghiệm là 0.77 ở nữ và 0.20 ở nam. Đây là dấu hiệu trôi công bằng cần điều tra, không đủ để kết luận phân biệt đối xử theo giới.
 
 ## 3. Điều tra tháng 6
 
-- So với tháng 5, đầu vào có trôi thêm không (PSI hai tháng): …
-- Nguyên nhân tìm thấy bằng `tai_hien.py --thang T6`: …
-- Số hồ sơ bị đề xuất khác đi, và nhóm nào chịu nhiều hơn: …
-- Thay đổi này lẽ ra phải qua ai, và phải ghi ở đâu: …
+- So với tháng 5, đầu vào có trôi thêm không (PSI hai tháng): T5 0.18; T6 0.17. PSI lớn nhất không tăng; tỷ lệ duyệt giảm từ 0.53 xuống 0.41 và DI từ 0.83 xuống 0.62, nên cần kiểm tra vết thay đổi thay vì quy nguyên nhân cho trôi đầu vào.
+- Nguyên nhân tìm thấy bằng `tai_hien.py --thang T6`: Trong bản kiểm thử cục bộ, phiên bản 2.0 và mã băm 2d8267ed khớp, điểm được tái hiện; 800/800 quyết định dùng ngưỡng 0.58 thay vì 0.50 đã duyệt theo tình huống TD-01. Không có dòng thay đổi ngưỡng trong nhật ký. T5 dùng đúng 0.50. Ví dụ Q04002 có điểm 0.5534; tại 0.58 bị đề xuất TU_CHOI, tại 0.50 sẽ DUYET; nhân viên thực tế đã duyệt.
+- Số hồ sơ bị đề xuất khác đi, và nhóm nào chịu nhiều hơn: 84/800 (10.5%), gồm 36/268 nữ (13.43%) và 48/532 nam (9.02%). Nam nhiều hơn về số tuyệt đối, nữ chịu ảnh hưởng nhiều hơn về tỷ lệ. Nhân viên vẫn duyệt 44/84 hồ sơ; không đồng nhất thay đổi đề xuất với thay đổi quyết định cuối.
+- Thay đổi này lẽ ra phải qua ai, và phải ghi ở đâu: CHU_HT đề xuất; RR_AI đánh giá mức độ và tác động; UB_AI phê duyệt trước khi áp dụng vì thay đổi ngưỡng tuyển dụng cấp 3 tác động trực tiếp đến quyết định. Ghi ngưỡng cũ/mới, người đề xuất, người duyệt, thời điểm và bằng chứng vào sổ đăng ký mô hình và nhật ký thay đổi; mỗi quyết định ghi ngưỡng thực tế. Tạm dừng, xét thủ công, rà 84 hồ sơ và chỉ khôi phục ngưỡng 0.50 sau khi kiểm tra, có quyết định hợp lệ.
 
 ## 4. Giám sát của con người
 
