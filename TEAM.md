@@ -33,8 +33,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm: Chưa ghi; tự cập nhật sau khi thực hiện phần được giao.
-- Điều học được: Tự ghi sau lab.
+- Việc đã làm: Soạn năm cổng phê duyệt; chuyển duy nhất Charter từ repo Ngày 10 TTK và bổ sung vòng đời Ngày 11; viết báo cáo mục 4–6 với nguồn SEC/NYDFS/SR 11-7; đăng ký giả thuyết Phần B bằng commit riêng trước kết quả và phân tích sáu đoạn monitoring theatre. Chạy huấn luyện và theo dõi Ngày 11 để có bằng chứng cho tỷ lệ đảo đề xuất, chưa làm sổ đăng ký thay Khánh. Ngưỡng trong Charter là đề xuất chờ Tiệp đối chiếu; báo cáo mục 1–3 và kiểm tra toàn bài còn chờ bàn giao. Chi tiết: ngay-11/ban-giao-tuan.md.
+- Điều học được: Tỷ lệ nhân viên đảo đề xuất tăng từ 0.29 ở T1 lên 0.43 ở T4 không tự chứng minh mô hình sai hay người đúng; cần kiểm tra nguồn điểm và kết quả độc lập. PSI đầu vào không giải thích được mọi thay đổi đầu ra, nên phải quản lý cả cấu hình, thẩm quyền dừng và bằng chứng tái hiện.
 
 ### @BSFactor
 

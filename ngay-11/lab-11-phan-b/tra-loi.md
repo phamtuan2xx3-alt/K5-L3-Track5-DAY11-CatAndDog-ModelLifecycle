@@ -8,10 +8,12 @@
 |---|---|---|---|---|
 | PSI tháng t | Phân phối bốn đặc trưng đầu vào tháng t giống phân phối tham chiếu; PSI lớn nhất chỉ do nhiễu lấy mẫu | Có ít nhất một đặc trưng thay đổi phân phối; PSI lớn nhất vượt mức do nhiễu | 0.01 cho thống kê PSI lớn nhất trong một tháng; chưa kiểm soát đồng thời sáu tháng | Một phía trên: PSI lớn bất thường; bootstrap H0 giữ cố định tập tham chiếu |
 | Đặc trưng × tháng | Phân phối từng đặc trưng trong từng tháng giống tham chiếu | Phân phối khác tham chiếu ở ít nhất một nhóm giá trị | 0.05 mỗi ô khi chưa hiệu chỉnh; Bonferroni kiểm soát FWER 0.05 và BH kiểm soát FDR 0.05 trên cùng họ 24 phép kiểm | Không định hướng: χ² bắt mọi thay đổi phân phối; bác bỏ ở đuôi trên của thống kê χ² |
-| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất DUYET giữ ở mức nền T1; không có thay đổi kéo dài | Tỷ lệ đề xuất DUYET tăng hoặc giảm kéo dài so với mức nền | Không gán α = 0.05 cho từng điểm; đăng ký CUSUM k = 0.5, h = 5 và ARL0 xấp xỉ 465 quan sát mỗi phía theo thiết kế lab | Hai phía; nối báo động với nhật ký thay đổi và cấu hình trước khi kết luận nguyên nhân |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất DUYET giữ ở mức nền gộp T1–T2 (giai đoạn I coi là ổn định); không có thay đổi kéo dài | Tỷ lệ đề xuất DUYET tăng hoặc giảm kéo dài so với mức nền | Không gán α = 0.05 cho từng điểm; đăng ký CUSUM k = 0.5, h = 5 và ARL0 xấp xỉ 465 quan sát mỗi phía theo thiết kế lab | Hai phía; nối báo động với nhật ký thay đổi và cấu hình trước khi kết luận nguyên nhân |
 | DI giới tính tháng t | DI giới tính = 0.80, mức sàng lọc đã chọn; dữ liệu chưa phân biệt được với mốc này | DI giới tính khác 0.80; chỉ kết luận thấp hơn mốc khi toàn bộ KTC nằm dưới 0.80 | 0.05 danh nghĩa mỗi tháng, dùng KTC bootstrap phân tầng 95%; chưa hiệu chỉnh đồng thời sáu tháng | Hai phía theo KTC 95%; KTC chứa 0.80 là chưa đủ bằng chứng, không phải chứng nhận đạt |
 
 Đăng ký do Tuấn soạn trước khi chạy `scripts/kiem_dinh.py` và trước khi có `ket-qua/phan-b-*` trong checkout này. Đây là phương án phân tích đã ghi trước, không ghi nhận thay xác nhận của Khánh/Tiệp. Giữ nguyên mục 0 khi ghép kết quả; nếu đổi phương án phải ghi ngày, lý do và phân biệt phân tích bổ sung sau khi xem số. Mốc công bằng 0.80 là ngưỡng sàng lọc của bài, không phải kết luận pháp lý.
+
+Đính chính trước khi chạy Phần B: mốc CUSUM là gộp T1–T2 đúng theo mô tả `scripts/kiem_dinh.py`, thay chữ T1 của bản đăng ký đầu tiên. Chưa có kết quả `phan-b-*` khi đính chính; không thay hướng kiểm định hoặc k/h theo kết quả.
 
 ## 1 · PSI dưới H0
 
@@ -42,8 +44,8 @@
 
 ## 5 · Monitoring theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do, mỗi đoạn một câu: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 1, 3, 5, 6, 8, 10
+- Lý do, mỗi đoạn một câu: [1] Gộp sáu tháng có thể che các thay đổi theo thời gian nên PSI gộp thấp không chứng minh mọi tháng ổn định; [3] Không hiệu chỉnh 240 phép kiểm làm tăng báo động sai và hai p nhỏ chưa chứng minh cần huấn luyện lại; [5] DI tăng theo thời gian chưa chứng minh cập nhật gây cải thiện vì thành phần ứng viên có thể thay đổi và chưa kiểm soát yếu tố gây nhiễu; [6] Chọn ngưỡng sau khi xem số để chỉ một tháng vượt là điều chỉnh theo kết quả và không còn là kế hoạch báo động đăng ký trước; [8] Đầu vào không trôi không bảo đảm quan hệ đầu vào–kết quả hoặc cấu hình vận hành giữ nguyên nên không suy ra độ chính xác không đổi; [10] p = 0.03 không đo mức nghiêm trọng và còn phải xét đa kiểm định cùng độ lớn tác động trước quyết định dừng.
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
