@@ -1,5 +1,7 @@
 # Bàn giao phần Tuấn · Ngày 11
 
+> Cập nhật sau khi pull đến `d4b140f`: đã nhận phần Khánh/Tiệp, ghép đủ báo cáo mục 1–6 và hoàn thiện B mục 3–4. Đã đối chiếu ngưỡng Charter với CSV, thống nhất thời hạn dừng 1 giờ trong báo cáo/Charter theo bảng nhóm. Chạy lại bốn phép kiểm B cho kết quả không đổi; điều tra T6 xác nhận 84 đề xuất khác đi. Cả ba lệnh `py -m labkit`, `py -m labkit --phan-b`, `py -m labkit --capstone` đều đạt. Các mục bên dưới là biên bản bàn giao trước khi nhận bài, không còn là trạng thái hiện tại. Chỉ còn nhận xét giảng viên Checkpoint 2 và tên nhóm đọc chéo chưa được cung cấp; không tự điền thay. Các bài đọc B không chấm điểm được ghi rõ không thực hiện; Phần C không bắt buộc chưa làm.
+
 ## Nội dung đã soạn
 
 - `cong-phe-duyet.csv`: đủ G1–G5, mỗi cổng một bằng chứng và người ký; G3 do KD ký kiểm định, G4 do UB_AI duyệt triển khai.

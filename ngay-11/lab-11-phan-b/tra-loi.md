@@ -19,7 +19,7 @@
 
 - Phân vị 99 của PSI lớn nhất dưới H0: 0.019 (từ bảng phân phối không bootstrap 2000 lần trong `ket-qua/phan-b-psi-null.md`, giá trị lớn nhất quan sát dưới H0 là 0.029).
 - Các tháng bác bỏ H0 ở α đã đăng ký: T3 (PSI = 0.174, p = 0.0005), T4 (PSI = 1.286, p = 0.0005), T5 (PSI = 0.182, p = 0.0005) và T6 (PSI = 0.173, p = 0.0005) đều bác bỏ H0 ở α = 0.01; T1 (PSI = 0.012, p = 0.1059) và T2 (PSI = 0.009, p = 0.3018) không bác bỏ H0.
-- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Rất lỏng so với phân phối không vì 0.10 cao hơn gấp hơn 5 lần phân vị 99 của PSI lớn nhất dưới H0 (0.019) và gấp hơn 3 lần cả mức lớn nhất dưới H0 (0.029); quy tắc 0.10/0.25 là kinh nghiệm không gắn với cỡ mẫu n hay tỷ lệ báo động sai α, nên với n = 800 nhiễu lấy mẫu nhỏ, nhiều thay đổi có ý nghĩa thống kê (PSI trong khoảng 0.02–0.09) vẫn không vượt 0.10, dù đổi lại ngưỡng 0.10 giúp tránh báo động vì thay đổi nhỏ ít tác động.
+- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: Khắt khe hơn đối với việc phát báo động (bảo thủ, khó vượt ngưỡng hơn) so với ngưỡng thống kê vì 0.10 cao hơn gấp hơn 5 lần phân vị 99 của PSI lớn nhất dưới H0 (0.019) và gấp hơn 3 lần cả mức lớn nhất dưới H0 (0.029); quy tắc 0.10/0.25 là kinh nghiệm không gắn với cỡ mẫu n hay tỷ lệ báo động sai α, nên với n = 800 nhiễu lấy mẫu nhỏ, nhiều thay đổi có ý nghĩa thống kê (PSI trong khoảng 0.02–0.09) vẫn không vượt 0.10, dù đổi lại ngưỡng 0.10 giúp tránh báo động vì thay đổi nhỏ ít tác động.
 - (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Khớp hoàn toàn đến ba chữ số thập phân ở cả bốn đặc trưng (Điểm bài kiểm tra 0.017 vs 0.017; Số lần vi phạm 0.014 vs 0.014; Số năm kinh nghiệm 0.017 vs 0.017; Loại xe 0.012 vs 0.012). Hệ số đúng là 1/N vì bootstrap giữ cố định tập gốc (M = 977) và chỉ rút lại tháng vận hành (N = 800); hệ số 1/M + 1/N chỉ dùng khi cả hai tập đều là mẫu ngẫu nhiên độc lập (nếu dùng sai, ngưỡng χ² 99% vọt lên 0.021–0.030, gần gấp đôi).
 - T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không nghiêm trọng như nhau; p = 0.0005 (= 1/2001) chỉ nói cả hai đều vượt xa nhiễu lấy mẫu chứ không đo độ lớn hay tác động thực tế. Về trôi đầu vào, T4 có PSI lớn nhất = 1.286 (Điểm bài kiểm tra, do đổi bộ đề TD-03 làm lệch tỷ lệ duyệt 0.32 và tỷ lệ khớp tụt xuống 0.57), lớn gấp hơn 7 lần T6 có PSI lớn nhất = 0.173 (Số năm kinh nghiệm, tương đương T3 = 0.174 và T5 = 0.182); trong khi mức nghiêm trọng của T6 lại đến từ thay đổi ngưỡng 0.58 không được duyệt khiến DI giới tính giảm xuống 0.62 chứ không phải do trôi đầu vào tăng thêm, nên luôn phải báo cáo độ lớn và bối cảnh cùng với p-value.
 
@@ -31,16 +31,16 @@
 
 ## 3 · CUSUM
 
-- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): …
-- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): …
-- Báo động không nối được với thay đổi nào trong nhật ký: …
-- Giải thích bằng ARL0: …
+- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): Q02406; báo tăng tại Q02421, phù hợp thời điểm đổi bộ đề ở TD-03. Đây là ước lượng từ lần cuối tổng CUSUM bằng 0, không phải thời điểm thay đổi được chứng minh chính xác.
+- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): Q04107; báo giảm tại Q04116. Cột ngưỡng T6 cho thấy 0.58 thay vì 0.50, dù không có dòng nhật ký phê duyệt; CUSUM phát hiện đổi tỷ lệ, vết kiểm toán mới giải thích nguyên nhân.
+- Báo động không nối được với thay đổi nào trong nhật ký: Báo giảm Q01503 ở T2, ước lượng bắt đầu Q01494, không có thay đổi tương ứng trong nhật ký. T6 cũng không có bản ghi thay đổi nhưng có bằng chứng trực tiếp từ cấu hình, nên không xếp T6 là báo động sai chỉ vì thiếu nhật ký.
+- Giải thích bằng ARL0: Với k = 0.5, h = 5, ARL0 xấp xỉ 465 quan sát mỗi phía theo thiết kế tham khảo của lab; trên 4800 quyết định, vài báo động sai là có thể xảy ra. Đây là thời gian trung bình tới báo động dưới H0 chứ không phải xác suất sai của từng báo động hoặc chu kỳ cố định; chuỗi Bernoulli và nền ước lượng có thể khác giả định thiết kế. Tổng 34 lần báo trong dữ liệu có cả thay đổi thật và báo lặp sau đặt lại, không được coi tất cả là báo sai hay lấy 4800/465 làm số báo sai chính xác.
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: …
-- Số ứng viên nữ cần để phát hiện DI = 0,80: …
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: …
+- Các tháng có KTC 95% không chứa 0,80: T4: [0.91, 1.00], nằm trên mốc; T6: [0.50, 0.75], nằm dưới mốc. T1, T2, T3, T5 đều chứa 0.80 nên chưa phân biệt được với mốc này; không đồng nghĩa đã chứng minh đạt.
+- Số ứng viên nữ cần để phát hiện DI = 0,80: 362, khoảng 4 tháng nếu có khoảng 100 nữ/tháng; kiểm định cỡ mẫu một phía α = 0.05, lực 0.80, so với H0 DI = 0.91, p_nam = 0.59 theo T1–T2. Đây là cận dưới vì công thức bỏ qua nhiễu tỷ lệ nam, khác câu hỏi KTC hai phía so với mốc 0.80 ở bảng theo tháng.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Báo hằng tháng DI, số nữ/nam, tỷ lệ duyệt, KTC và thành phần kinh nghiệm; bổ sung cửa sổ tích lũy đủ cỡ mẫu, giữ riêng giai đoạn có đổi nguồn/ngưỡng để tránh gộp che sự cố. Khoảng 100 nữ/tháng thường thiếu lực để phát hiện giảm nhỏ; không trì hoãn điều tra khi có cảnh báo hoặc cấu hình chưa duyệt. Ngưỡng tác nghiệp vẫn áp dụng theo kế hoạch nhóm, KTC giúp đánh giá độ bất định; kiểm tra giao thoa và nhãn độc lập trước kết luận về công bằng, không coi ngưỡng 0.80 là kết luận pháp lý.
 
 ## 5 · Monitoring theatre
 
@@ -49,21 +49,21 @@
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
-- Bảng 2×2 (TP, FP, FN, TN): …
-- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: …
-- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: …
-- Một lý do AUC theo khung giờ bị lệch: …
-- Giai đoạn COVID hiện ra ở kiểm định nào: …
+- Bảng 2×2 (TP, FP, FN, TN): Không thực hiện bài đọc tự chọn trong lần nộp này.
+- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: Không thực hiện bài đọc tự chọn.
+- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: Không thực hiện bài đọc tự chọn.
+- Một lý do AUC theo khung giờ bị lệch: Không thực hiện bài đọc tự chọn.
+- Giai đoạn COVID hiện ra ở kiểm định nào: Không thực hiện bài đọc tự chọn.
 
 ## 7 · Epic và COVID (không chấm điểm)
 
-- KTC 95% hiệu tỷ lệ tuần +21 so với −21: …
-- Tuần CUSUM báo động: …
-- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: …
-- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: …
+- KTC 95% hiệu tỷ lệ tuần +21 so với −21: Không thực hiện bài thực hành tự chọn trong lần nộp này.
+- Tuần CUSUM báo động: Không thực hiện bài thực hành tự chọn.
+- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: Không thực hiện bài thực hành tự chọn.
+- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: Không thực hiện bài thực hành tự chọn.
 
 ## 8 · Suy luận ngược EEOC (không chấm điểm)
 
-- Quy tắc 4/5 là sàng lọc hay kiểm định: …
-- Rủi ro còn lại nếu bỏ báo cáo DI: …
-- Câu gửi Ủy ban: …
+- Quy tắc 4/5 là sàng lọc hay kiểm định: Không thực hiện bài suy luận tự chọn trong lần nộp này.
+- Rủi ro còn lại nếu bỏ báo cáo DI: Không thực hiện bài suy luận tự chọn.
+- Câu gửi Ủy ban: Không thực hiện bài suy luận tự chọn.
