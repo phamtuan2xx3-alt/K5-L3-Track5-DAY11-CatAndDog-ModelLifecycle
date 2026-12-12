@@ -1,5 +1,7 @@
 # Bàn giao phần Tuấn · Ngày 11
 
+> Cập nhật hoàn thiện mở rộng: đã làm B mục 6–8 (Epic, COVID và lập luận EEOC), toàn bộ Phần C và thử sửa chữ ký rồi khôi phục; kết quả lưu trong `ket-qua/`. Đã soạn phiếu ra lớp và bài cá nhân FaceCheck của Tuấn tại `ngay-11/bai-ca-nhan-tuan.md`; chưa nộp thay trên LMS/giấy. Ba bộ kiểm tra Lab/B/capstone đều đạt và `nang_cao.py tat-ca` chạy thành công. Phần “chưa làm tự chọn” ở các biên bản cũ dưới đây đã được thay bằng trạng thái này. Nhận xét giảng viên Checkpoint 2 và nhóm đọc chéo vẫn chưa có thông tin thực tế để bổ sung; không xác nhận đã xử lý hai đầu vào này.
+
 > Cập nhật sau khi pull đến `d4b140f`: đã nhận phần Khánh/Tiệp, ghép đủ báo cáo mục 1–6 và hoàn thiện B mục 3–4. Đã đối chiếu ngưỡng Charter với CSV, thống nhất thời hạn dừng 1 giờ trong báo cáo/Charter theo bảng nhóm. Chạy lại bốn phép kiểm B cho kết quả không đổi; điều tra T6 xác nhận 84 đề xuất khác đi. Cả ba lệnh `py -m labkit`, `py -m labkit --phan-b`, `py -m labkit --capstone` đều đạt. Các mục bên dưới là biên bản bàn giao trước khi nhận bài, không còn là trạng thái hiện tại. Chỉ còn nhận xét giảng viên Checkpoint 2 và tên nhóm đọc chéo chưa được cung cấp; không tự điền thay. Các bài đọc B không chấm điểm được ghi rõ không thực hiện; Phần C không bắt buộc chưa làm.
 
 ## Nội dung đã soạn

@@ -49,21 +49,27 @@
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
-- Bảng 2×2 (TP, FP, FN, TN): Không thực hiện bài đọc tự chọn trong lần nộp này.
-- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: Không thực hiện bài đọc tự chọn.
-- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: Không thực hiện bài đọc tự chọn.
-- Một lý do AUC theo khung giờ bị lệch: Không thực hiện bài đọc tự chọn.
-- Giai đoạn COVID hiện ra ở kiểm định nào: Không thực hiện bài đọc tự chọn.
+- Bảng 2×2 (TP, FP, FN, TN): 843, 6128, 1709, 29775; tổng 38455 lượt, 2552 dương tính và 6971 cảnh báo. Tính theo số đề cho; xem `ket-qua/epic-tu-chon.md`.
+- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: 33.03% / 12.09% / 82.93% / 8.27 cảnh báo để gặp một ca dương tính được bắt trong bảng này; không phải hiệu quả nhân quả của cảnh báo đối với điều trị.
+- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: Nếu thời điểm/nhãn dựa vào hành động của bác sĩ, đặc trưng phản ánh xét nghiệm hay can thiệp có thể tiết lộ nhãn hoặc sự nghi ngờ đã có; mô hình học dấu vết chăm sóc thay vì nguy cơ trước khi được nhận ra. Đây là cơ chế rò rỉ có thể làm điểm phát triển lạc quan, cần kiểm tra mốc thời gian từng biến; không suy ra mọi biến đều đã rò rỉ.
+- Một lý do AUC theo khung giờ bị lệch: Người nằm viện lâu đóng góp nhiều khung giờ tương quan, nhiều giờ âm dễ phân biệt có thể lấn át cửa sổ gần khởi phát; AUC theo giờ vì thế không trả lời đúng câu hỏi phát hiện sớm trên từng lượt nhập viện.
+- Giai đoạn COVID hiện ra ở kiểm định nào: CUSUM trên tỷ lệ cảnh báo hoặc kiểm định chênh hai tỷ lệ; ở bài này dùng hướng tăng thay cho chuỗi tỷ lệ duyệt DriverFast. Không gọi đó là PSI đầu vào khi chưa có phân phối đặc trưng.
+
+Nguồn số và bối cảnh: [Wong và cộng sự, kiểm định ESM 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233/). Bảng tính dùng quy ước đếm nhị phân của câu hỏi; không suy ra mô hình đã giúp nhận diện trước bác sĩ.
 
 ## 7 · Epic và COVID (không chấm điểm)
 
-- KTC 95% hiệu tỷ lệ tuần +21 so với −21: Không thực hiện bài thực hành tự chọn trong lần nộp này.
-- Tuần CUSUM báo động: Không thực hiện bài thực hành tự chọn.
-- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: Không thực hiện bài thực hành tự chọn.
-- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: Không thực hiện bài thực hành tự chọn.
+- KTC 95% hiệu tỷ lệ tuần +21 so với −21: Theo hai dòng mốc −21 và +21 của CSV: 953/10159 = 0.093808 và 1363/6634 = 0.205457; hiệu 0.111648, KTC Wald độc lập 95% [0.100393, 0.122903], không chứa 0. Tức tăng 11.16 điểm phần trăm, khoảng [10.04, 12.29]; đây chưa phải KTC hiệu chỉnh cụm.
+- Tuần CUSUM báo động: Mốc +7 ngày, tức tuần +1 sau ca COVID đầu; S = 5.790 > 5. Gộp sáu dòng đầu làm nền p0 = 0.089882, z_t = (p_t−p0)/sqrt(p0(1−p0)/n_t), k = 0.5, h = 5; bắt đầu giám sát sau sáu dòng nền. CSV dùng số ngày (bước 7), nên mốc +21 là tuần +3 dù câu hỏi gọi “tuần +21”. Tín hiệu sớm phù hợp nhu cầu rà/tạm dừng cảnh báo khi bối cảnh dịch đổi; không suy ra ngày dừng tháng 4/2020 của Michigan từ mốc tương đối gộp nhiều hệ thống.
+- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: Với tương quan dương trong cùng bệnh nhân, cỡ mẫu hiệu dụng nhỏ hơn nên sai số chuẩn điều chỉnh thường lớn hơn, p-value thường lớn hơn và KTC rộng hơn so với phép tính coi mọi ngày độc lập. Chưa thể tính mức điều chỉnh từ bảng gộp; cần ID bệnh nhân/bệnh viện và phương pháp theo cụm.
+- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: Chỉ trực tiếp quan sát được trôi đầu ra/cường độ cảnh báo và thay đổi dân số; có thể do cơ cấu bệnh nhân, quy trình đo hoặc quan hệ đặc trưng–sepsis. Không đủ dữ liệu đầu vào và nhãn để phân biệt chắc chắn trôi dữ liệu với trôi khái niệm hoặc kết luận mô hình hỏng; vẫn có thể hạn chế dùng để quản lý quá tải cảnh báo và rà an toàn.
+
+Nguồn và phương pháp: [Wong và cộng sự, 24 bệnh viện](https://pmc.ncbi.nlm.nih.gov/articles/PMC8605481/), CSV đề bài và bảng tính `ket-qua/epic-tu-chon.md`. Bài báo mô tả thời gian tương đối và thay đổi cảnh báo; phép tính trên là bài tập từ CSV, không phải tái phân tích dữ liệu bệnh nhân gốc.
 
 ## 8 · Suy luận ngược EEOC (không chấm điểm)
 
-- Quy tắc 4/5 là sàng lọc hay kiểm định: Không thực hiện bài suy luận tự chọn trong lần nộp này.
-- Rủi ro còn lại nếu bỏ báo cáo DI: Không thực hiện bài suy luận tự chọn.
-- Câu gửi Ủy ban: Không thực hiện bài suy luận tự chọn.
+- Quy tắc 4/5 là sàng lọc hay kiểm định: Là quy tắc sàng lọc về độ lớn tương đối, không phải phép kiểm định với α và lực cố định; bản §1607.4(D) cũng xét cỡ mẫu và ý nghĩa thống kê. KTC DI ở T5 [0.71, 0.96] chứa 0.80 nên điểm 0.83 không chứng minh đạt; T6 [0.50, 0.75] hoàn toàn dưới mốc và đáng điều tra hơn. Không nhầm không bác bỏ với chứng minh không có tác động bất lợi.
+- Rủi ro còn lại nếu bỏ báo cáo DI: Theo thông cáo EEOC, rút hướng dẫn không xóa trách nhiệm disparate impact theo Title VII hay yêu cầu lưu hồ sơ. Nếu AEDT thuộc phạm vi NYC thì nghĩa vụ kiểm toán thiên lệch, công bố và thông báo vẫn cần đánh giá riêng; nghĩa vụ EU AI Act về rủi ro, giám sát con người và giám sát sau triển khai cũng không bị quyết định EEOC tự động hủy. Phải xét phạm vi/lịch áp dụng hiện hành của từng luật, không suy ngày hiệu lực từ bài phân tích hoặc dùng DI đơn lẻ làm chứng nhận tuân thủ.
+- Câu gửi Ủy ban: Nhóm giữ DI 0.80 như mốc sàng lọc nội bộ có giải trình, báo cùng KTC, cỡ mẫu, độ lớn tác động, giao thoa và mức phù hợp công việc; Ủy ban duyệt ngưỡng cùng hành động trước khi xem dữ liệu mới, và Pháp chế xác nhận nghĩa vụ từng thị trường, không coi rút quy tắc 4/5 là lý do ngừng giám sát.
+
+Nguồn đã đối chiếu: [EEOC, thông cáo 8/12/2026](https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures), [§1607.4(D)](https://www.law.cornell.edu/cfr/text/29/1607.4), [NYC DCWP](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page). Thông cáo nói hiệu lực sau 30 ngày kể từ đăng Federal Register; phần trả lời không tự suy ra ngày hiệu lực. Nội dung này là lập luận bài học, không thay rà soát pháp lý.
