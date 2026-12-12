@@ -49,7 +49,7 @@
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
-- Bảng 2×2 (TP, FP, FN, TN): 843, 6128, 1709, 29775; tổng 38455 lượt, 2552 dương tính và 6971 cảnh báo. Tính theo số đề cho; xem `ket-qua/epic-tu-chon.md`.
+- Bảng 2×2 (TP, FP, FN, TN): 843, 6128, 1709, 29775; tổng 38455 lượt, 2552 dương tính và 6971 cảnh báo. Tính trực tiếp theo số đề cho: TP = 2552 − 1709; FP = 6971 − TP; TN = 38455 − TP − FP − FN.
 - Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: 33.03% / 12.09% / 82.93% / 8.27 cảnh báo để gặp một ca dương tính được bắt trong bảng này; không phải hiệu quả nhân quả của cảnh báo đối với điều trị.
 - Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: Nếu thời điểm/nhãn dựa vào hành động của bác sĩ, đặc trưng phản ánh xét nghiệm hay can thiệp có thể tiết lộ nhãn hoặc sự nghi ngờ đã có; mô hình học dấu vết chăm sóc thay vì nguy cơ trước khi được nhận ra. Đây là cơ chế rò rỉ có thể làm điểm phát triển lạc quan, cần kiểm tra mốc thời gian từng biến; không suy ra mọi biến đều đã rò rỉ.
 - Một lý do AUC theo khung giờ bị lệch: Người nằm viện lâu đóng góp nhiều khung giờ tương quan, nhiều giờ âm dễ phân biệt có thể lấn át cửa sổ gần khởi phát; AUC theo giờ vì thế không trả lời đúng câu hỏi phát hiện sớm trên từng lượt nhập viện.
@@ -64,7 +64,7 @@ Nguồn số và bối cảnh: [Wong và cộng sự, kiểm định ESM 2021](h
 - Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: Với tương quan dương trong cùng bệnh nhân, cỡ mẫu hiệu dụng nhỏ hơn nên sai số chuẩn điều chỉnh thường lớn hơn, p-value thường lớn hơn và KTC rộng hơn so với phép tính coi mọi ngày độc lập. Chưa thể tính mức điều chỉnh từ bảng gộp; cần ID bệnh nhân/bệnh viện và phương pháp theo cụm.
 - Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: Chỉ trực tiếp quan sát được trôi đầu ra/cường độ cảnh báo và thay đổi dân số; có thể do cơ cấu bệnh nhân, quy trình đo hoặc quan hệ đặc trưng–sepsis. Không đủ dữ liệu đầu vào và nhãn để phân biệt chắc chắn trôi dữ liệu với trôi khái niệm hoặc kết luận mô hình hỏng; vẫn có thể hạn chế dùng để quản lý quá tải cảnh báo và rà an toàn.
 
-Nguồn và phương pháp: [Wong và cộng sự, 24 bệnh viện](https://pmc.ncbi.nlm.nih.gov/articles/PMC8605481/), CSV đề bài và bảng tính `ket-qua/epic-tu-chon.md`. Bài báo mô tả thời gian tương đối và thay đổi cảnh báo; phép tính trên là bài tập từ CSV, không phải tái phân tích dữ liệu bệnh nhân gốc.
+Nguồn và phương pháp: [Wong và cộng sự, 24 bệnh viện](https://pmc.ncbi.nlm.nih.gov/articles/PMC8605481/), CSV đề bài và công thức tính nêu trong các câu trả lời trên. Bài báo mô tả thời gian tương đối và thay đổi cảnh báo; phép tính trên là bài tập từ CSV, không phải tái phân tích dữ liệu bệnh nhân gốc.
 
 ## 8 · Suy luận ngược EEOC (không chấm điểm)
 

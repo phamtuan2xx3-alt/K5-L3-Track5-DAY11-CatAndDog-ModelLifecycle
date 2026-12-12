@@ -21,7 +21,7 @@
 
 - Tháng bị từ chối chạy: T6; ngưỡng vận hành 0.58 khác cấu hình 0.50 đã ký, các tháng T1–T5 được chấp nhận ở trạng thái file hợp lệ.
 - Số quyết định bị lật: 84 đề xuất ở T6 so với ngưỡng đã ký; không đồng nghĩa 84 quyết định cuối của nhân viên bị đổi.
-- Sửa ngưỡng trong file chữ ký thì kết quả là gì: Đã thử đổi `statement.predicate.cau_hinh_van_hanh.nguong_duyet` thành 0.58 và giữ HMAC cũ; script báo chữ ký SAI, cả T1–T6 bị TỪ CHỐI chạy. Đã khôi phục nguyên file hợp lệ và chạy lại; bằng chứng thử nghiệm ở `ket-qua/phan-c-thu-sua-chu-ky.md`, báo cáo chính ở `ket-qua/phan-c-ky.md`. Khóa lab là khóa minh họa công khai, không phải bảo vệ triển khai thật.
+- Sửa ngưỡng trong file chữ ký thì kết quả là gì: Đã thử đổi `statement.predicate.cau_hinh_van_hanh.nguong_duyet` thành 0.58 và giữ HMAC cũ; script báo chữ ký SAI, cả T1–T6 bị TỪ CHỐI chạy. Đã khôi phục nguyên file hợp lệ và chạy lại; kết quả thử nghiệm được ghi trực tiếp tại câu trả lời này, báo cáo trạng thái đã khôi phục ở `ket-qua/phan-c-ky.md`. Khóa lab là khóa minh họa công khai, không phải bảo vệ triển khai thật.
 - Một điểm OMS/Sigstore thật mạnh hơn HMAC của lab: Chữ ký bất đối xứng cho phép bên kiểm tra xác minh mà không giữ bí mật có thể dùng để ký lại; Sigstore còn gắn danh tính chứng thư và nhật ký minh bạch. HMAC dùng chung khóa nên bên biết khóa kiểm tra cũng có thể ký giả. Chữ ký hợp lệ chỉ chứng minh tính toàn vẹn/xuất xứ theo chính sách tin cậy, không chứng minh mô hình công bằng hay đúng.
 
 ## 4 · Đề xuất cho Ủy ban

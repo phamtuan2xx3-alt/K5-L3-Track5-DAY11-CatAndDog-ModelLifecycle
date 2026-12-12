@@ -6,9 +6,9 @@
 
 ## Thành viên
 
-Thông tin thành viên theo yêu cầu của Tuấn; thông tin Tuấn được đối chiếu từ `TEAM.md` của lab Ngày 10. Phân công chi tiết và nguồn kế thừa: [PHAN_CONG.md](PHAN_CONG.md).
+Thông tin thành viên theo yêu cầu của Tuấn; thông tin Tuấn được đối chiếu từ `TEAM.md` của lab Ngày 10.
 
-**Giới hạn phần lab cũ của Tuấn:** chỉ chuyển nội dung Charter từ repo `K5-L3-Track5-DAY10-TTK-FairnessAudit`, giữ mục Ngày 11; đọc phản hồi Checkpoint 2 đúng nhóm nếu có. Không gom bài từ các repo lab khác, không chép dữ liệu/mô hình/kết quả cũ. Chi tiết ràng buộc nguồn nằm trong PHAN_CONG.md.
+**Giới hạn phần lab cũ của Tuấn:** chỉ chuyển nội dung Charter từ repo `K5-L3-Track5-DAY10-TTK-FairnessAudit`, giữ mục Ngày 11; đọc phản hồi Checkpoint 2 đúng nhóm nếu có. Không gom bài từ các repo lab khác, không chép dữ liệu/mô hình/kết quả cũ.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
@@ -37,7 +37,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm: Soạn năm cổng phê duyệt; chuyển duy nhất Charter từ repo Ngày 10 TTK và bổ sung vòng đời Ngày 11; viết báo cáo mục 4–6 với nguồn SEC/NYDFS/SR 11-7; đăng ký giả thuyết Phần B bằng commit riêng trước kết quả và phân tích sáu đoạn monitoring theatre. Chạy huấn luyện và theo dõi Ngày 11 để có bằng chứng cho tỷ lệ đảo đề xuất, chưa làm sổ đăng ký thay Khánh. Ngưỡng trong Charter là đề xuất chờ Tiệp đối chiếu; báo cáo mục 1–3 và kiểm tra toàn bài còn chờ bàn giao. Chi tiết: ngay-11/ban-giao-tuan.md.
+- Việc đã làm: Soạn năm cổng phê duyệt; chuyển duy nhất Charter từ repo Ngày 10 TTK và bổ sung vòng đời Ngày 11; viết báo cáo mục 4–6 với nguồn SEC/NYDFS/SR 11-7; đăng ký giả thuyết Phần B bằng commit riêng trước kết quả và phân tích sáu đoạn monitoring theatre. Chạy huấn luyện và theo dõi Ngày 11 để có bằng chứng cho tỷ lệ đảo đề xuất, chưa làm sổ đăng ký thay Khánh. Đã ghép báo cáo mục 1–3 từ Khánh/Tiệp, đối chiếu ngưỡng Charter và kiểm tra toàn bài.
 - Điều học được: Tỷ lệ nhân viên đảo đề xuất tăng từ 0.29 ở T1 lên 0.43 ở T4 không tự chứng minh mô hình sai hay người đúng; cần kiểm tra nguồn điểm và kết quả độc lập. PSI đầu vào không giải thích được mọi thay đổi đầu ra, nên phải quản lý cả cấu hình, thẩm quyền dừng và bằng chứng tái hiện.
 
 ### @BSFactor
